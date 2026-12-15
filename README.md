@@ -46,3 +46,7 @@ DevMe supports multiple themes. The active theme can be changed from Settings. E
 ## License
 
 MIT License
+
+## Write-up
+
+[A 42-Line Script Makes My Chrome New Tab Appear Instantly. It Replays a Snapshot of Itself](https://medium.com/@nijeesh10th/a-42-line-script-makes-my-chrome-new-tab-appear-instantly-it-replays-a-snapshot-of-itself-e81b02b4466e)
